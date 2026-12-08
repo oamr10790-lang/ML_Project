@@ -88,6 +88,16 @@ The following models are included:
 
 Scaling is performed inside each Pipeline to ensure that the scaler is fitted on the training data and avoid data leakage.
 
+### 7. Tree-Based Models, Boosting & Comparison
+
+- Implement a Decision Tree classifier.
+- Implement a Random Forest classifier.
+- Implement Gradient Boosting and AdaBoost classifiers.
+- Evaluate all tree-based models using the shared `evaluate_classifier()` function.
+- Update the overall model comparison table to include all evaluated models.
+- Identify the best-performing model for each evaluation metric.
+- Generate a TN, FP, FN, and TP error breakdown table.
+
 ## Model Evaluation
 
 Models are evaluated using a shared evaluation workflow.
@@ -98,12 +108,17 @@ The evaluation includes:
 - Precision
 - Recall
 - F1-score
+- Specificity
 - Confusion Matrix
 - ROC-AUC
 
-A results dictionary is used to collect model evaluation outputs and support comparisons between classifiers.
+A shared results dictionary collects model evaluation outputs and supports comparisons between classifiers.
 
-> Actual metric values and the final model comparison will be added after the evaluation stages are completed and verified.
+The project also includes:
+
+- Overall model comparison ranked by F1-score.
+- Best model identification for each evaluation metric.
+- Confusion matrix error breakdown (TN, FP, FN, TP).
 
 ## Technologies Used
 
@@ -177,9 +192,9 @@ The README is updated incrementally as new stages are completed.
 
 ## Project Status
 
-**Completed stages:** Tasks 1–6
+**Completed stages:** Tasks 1–7
 
-**Current focus:** Continuing model development, evaluation, and comparison.
+**Current focus:** Further model development, evaluation, and comparison.
 
 ---
 
