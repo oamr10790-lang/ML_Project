@@ -1,6 +1,6 @@
 # Heart Disease Classification
 
-A Machine Learning classification project built with Python and Scikit-learn. The project follows a structured workflow covering data inspection, cleaning, preprocessing, feature analysis, model training, and evaluation.
+A Machine Learning classification project built with Python and Scikit-learn. The project follows a structured workflow covering data inspection, cleaning, preprocessing, feature analysis, model training, evaluation, and visualization.
 
 ## Project Overview
 
@@ -98,6 +98,16 @@ Scaling is performed inside each Pipeline to ensure that the scaler is fitted on
 - Identify the best-performing model for each evaluation metric.
 - Generate a TN, FP, FN, and TP error breakdown table.
 
+### 8. Visualization, ROC Curves & Final Model Recommendation
+
+- Generate an Accuracy comparison chart with a baseline reference line.
+- Compare Precision, Recall, and F1-score across all evaluated models.
+- Visualize confusion matrices for all models side by side.
+- Plot combined ROC curves and compare ROC-AUC scores.
+- Analyze False Positives (FP) and False Negatives (FN) across models.
+- Identify a candidate model based on medical error costs, prioritizing lower False Negatives and using False Positives as a tie-breaker.
+- Provide a final model recommendation based on the evaluation results.
+
 ## Model Evaluation
 
 Models are evaluated using a shared evaluation workflow.
@@ -119,6 +129,13 @@ The project also includes:
 - Overall model comparison ranked by F1-score.
 - Best model identification for each evaluation metric.
 - Confusion matrix error breakdown (TN, FP, FN, TP).
+- Accuracy and classification metrics comparison charts.
+- Side-by-side confusion matrix visualizations.
+- Combined ROC curves for model performance comparison.
+- Medical error analysis comparing False Positives and False Negatives.
+- Final candidate recommendation based on classification error costs.
+
+**Note:** The final recommendation is based on the current test set and is intended for educational analysis only. It is not a clinical diagnosis or a validated medical deployment decision.
 
 ## Technologies Used
 
@@ -192,10 +209,6 @@ The README is updated incrementally as new stages are completed.
 
 ## Project Status
 
-**Completed stages:** Tasks 1–7
+**Completed stages:** Tasks 1–8
 
-**Current focus:** Further model development, evaluation, and comparison.
-
----
-
-*This README will be updated as the project progresses.*
+**Current focus:** Final project review, result interpretation, and documentation improvements.
