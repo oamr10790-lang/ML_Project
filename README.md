@@ -150,19 +150,23 @@ The project also includes:
 
 ## Repository Structure
 
-```text
 ML_Project/
-│
 ├── data/
-│   └── raw/
-│       └── heart.csv
-│
+│   ├── raw/
+│   │   └── heart.csv
+│   └── processed/
 ├── notebooks/
 │   └── 01_data_loading_checks.ipynb
-│
-├── .gitignore
+├── results/
+│   ├── all_models_comparison.csv
+│   ├── best_models_per_metric.csv
+│   ├── error_breakdown.csv
+│   ├── final_model_comparison.csv
+│   └── medical_error_analysis.csv
+├── reports/
+│   └── figures/
+├── src/
 └── README.md
-```
 
 ## Getting Started
 
