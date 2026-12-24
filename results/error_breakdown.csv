@@ -1,0 +1,10 @@
+Model,TN,FP,FN,TP
+Naive Bayes,23,5,8,25
+Logistic Regression,21,7,5,28
+KNN (k=5),20,8,5,28
+KNN (k=11),20,8,5,28
+SVC (RBF),20,8,6,27
+Decision Tree,22,6,6,27
+Random Forest,20,8,7,26
+Gradient Boosting,19,9,8,25
+AdaBoost,22,6,10,23
