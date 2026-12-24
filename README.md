@@ -216,3 +216,17 @@ The README is updated incrementally as new stages are completed.
 **Completed stages:** Tasks 1–8
 
 **Current focus:** Final project review, result interpretation, and documentation improvements.
+
+## Visualizations
+
+### Accuracy Comparison
+![Accuracy Comparison](reports/figures/accuracy_comparison.png)
+
+### Classification Metrics Comparison
+![Classification Metrics](reports/figures/classification_metrics_comparison.png)
+
+### Confusion Matrices
+![Confusion Matrices](reports/figures/confusion_matrices.png)
+
+### ROC Curves Comparison
+![ROC Curves](reports/figures/roc_curves_comparison.png)
