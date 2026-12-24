@@ -1,0 +1,7 @@
+Metric,Best Model,Score
+Accuracy,Logistic Regression,0.8032786885245902
+Precision,Naive Bayes,0.8333333333333334
+Recall,Logistic Regression,0.8484848484848485
+F1,Logistic Regression,0.8235294117647058
+Specificity,Naive Bayes,0.8214285714285714
+ROC_AUC,Naive Bayes,0.8841991341991342
